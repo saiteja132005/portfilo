@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+    <title>My Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f5f5;
+        }
+
+        header {
+            background: #000;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #222;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #fff;
+            margin: 15px;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        .hero {
+            padding: 60px;
+            text-align: center;
+            background: #fff;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .section {
+            padding: 40px;
+            margin: 20px;
+            background: #ffffff;
+            border-radius: 8px;
+        }
+
+        .projects {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .project-card {
+            background: #eee;
+            padding: 20px;
+            border-radius: 10px;
+            width: calc(33% - 20px);
+            min-width: 250px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #000;
+            color: #fff;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Portfolio</h1>
+        <p>Web Developer | Designer | Programmer</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="hero">
+        <h1>Hello, I'm <span style="color:#0077ff;">Your Name</span></h1>
+        <p>A passionate developer building modern and responsive websites.</p>
+    </div>
+
+    <div id="about" class="section">
+        <h2>About Me</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+           Fugiat quo impedit perspiciatis blanditiis ipsum sequi minus 
+           saepe pariatur dignissimos.</p>
+    </div>
+
+    <div id="projects" class="section">
+        <h2>My Projects</h2>
+
+        <div class="projects">
+            <div class="project-card">
+                <h3>Project 1</h3>
+                <p>Short description of your project.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Project 2</h3>
+                <p>Short description of your project.</p>
+            </div>
+
+            <div class="project-card">
+                <h3>Project 3</h3>
+                <p>Short description of your project.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="contact" class="section">
+        <h2>Contact Me</h2>
+        <p>Email: yourname@example.com</p>
+        <p>Phone: +123 456 7890</p>
+    </div>
+
+    <footer>
+        <p>© 2025 Your Name. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
